@@ -12,7 +12,7 @@ const sandBeige = "#D9C49D";
 export default function Header() {
   const pathname = usePathname();
   const [isOpen, setIsOpen] = useState(false);
-  const isFloatingNav = pathname === "/beranda" || pathname === "/tentang";
+  const isFloatingNav = pathname === "/beranda" || pathname === "/tentang" || pathname === "/dashboard";
   const navTagline =
     pathname === "/tentang"
       ? "Digital Trust Intelligence"
